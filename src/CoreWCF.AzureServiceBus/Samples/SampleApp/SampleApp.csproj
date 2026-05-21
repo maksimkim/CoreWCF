@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>CoreWCF.AzureServiceBus.SampleApp</RootNamespace>
+    <AssemblyName>CoreWCF.AzureServiceBus.SampleApp</AssemblyName>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+    <!-- This is a runnable sample, not a unit-test assembly -->
+    <IsTestProject>false</IsTestProject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <PackageReference Include="Azure.Identity" />
+    <PackageReference Include="Azure.Messaging.ServiceBus" />
+    <PackageReference Include="System.ServiceModel.Primitives" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\CoreWCF.AzureServiceBus.csproj" />
+    <ProjectReference Include="..\..\..\CoreWCF.AzureServiceBus.Client\src\CoreWCF.AzureServiceBus.Client.csproj" />
+  </ItemGroup>
+
+</Project>

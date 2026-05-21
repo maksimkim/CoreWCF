@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>CoreWCF.AzureServiceBus.Client</AssemblyName>
+    <PackageId>CoreWCF.AzureServiceBus.Client</PackageId>
+    <RootNamespace />
+    <Nullable>enable</Nullable>
+    <Description>Client-side System.ServiceModel binding for CoreWCF services hosted on the Azure Service Bus transport.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Azure.Messaging.ServiceBus" />
+    <PackageReference Include="System.ServiceModel.Primitives" />
+  </ItemGroup>
+
+</Project>
